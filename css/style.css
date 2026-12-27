@@ -1,0 +1,282 @@
+@font-face {
+    font-family: "Bevan";
+    src: url("font/Bevan/Bevan-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Gruppo";
+    src: url("font/Gruppo/Gruppo-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Ubuntu Condensed";
+    src: url("font/ubuntu/UbuntuCondensed-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Ubuntu Light";
+    src: url("font/ubuntu/Ubuntu-Light.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Ubuntu Thin";
+    src: url("font/ubuntu/UbuntuSans_Condensed-Thin.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    font-family: "Ubuntu Condensed", sans-serif;
+    font-size: 1em;
+    line-height: 1.4;
+    color: #A3B8BF;
+    background-color: #0B1A22;
+}
+
+ul {
+    list-style: none;
+}
+
+p {
+    padding-bottom: 0.4rem;
+}
+
+/* ------ Header style ------ */
+main > section > header {
+    padding: 1.2rem 1.2rem 0.4rem 1.2rem;
+}
+
+/* ------ Title style ------ */
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 400;
+}
+
+h1 {
+    font-family: "Bevan", sans-serif;
+    font-size: clamp(3.2rem, 6vw, 4.8rem);
+    letter-spacing: 0.1rem;
+    line-height: 0.72;
+    text-transform: uppercase;
+    color: #E8EEF0;
+}
+
+h1 span {
+    font-size: clamp(2.4rem, calc(6vw - 0.8rem), 4rem);
+    font-style: italic;
+    text-transform: capitalize;
+    color: #6BB3C8;
+}
+
+h2,
+.baseline {
+    font-family: "Gruppo", sans-serif;
+    font-size: clamp(1.2rem, 2vw, 1.2rem);
+    line-height: 0.8;
+    text-shadow: #000000 1px 1px 1px;
+    color: #e6b000;
+}
+
+h3 {
+    font-family: "Bevan", sans-serif;
+    font-size: clamp(1.6rem, 6vw, 2.4rem);
+    letter-spacing: 0.04rem;
+    line-height: 1.2;
+    text-transform: capitalize;
+    text-shadow: #000000 1px 1.5px 1.5px;
+    color: #E8EEF0;
+}
+
+h3 span {
+    color: #6BB3C8;
+}
+
+h4 {
+    padding-bottom: 1px;
+    font-family: "Gruppo", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1;
+    color: #E8EEF0;
+}
+
+h5 {
+    font-family: "Gruppo", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #7AB8C8;
+}
+
+body > header,
+main > section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    scroll-snap-align: start;
+}
+
+#cover {
+    justify-content: center;
+    padding: 1.2rem;
+}
+
+#cover .baseline {
+    flex-direction: column;
+    order: -1;
+    margin-bottom: 3.2rem;
+}
+
+#cover .description {
+    margin-top: 3.2rem;
+    font-family: "Ubuntu Light", sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.02rem;
+    line-height: 1.28;
+}
+
+.tiles {
+    display: flex;
+    flex-direction: column;
+}
+
+.tile {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: 1.2rem;
+    border-bottom: 0.02rem solid #102d35;
+}
+
+.tile header {
+    position: relative;
+}
+
+.tile .meta {
+    position: absolute;
+    right: -0.4rem;
+    top: -0.4rem;
+    font-family: "Gruppo", sans-serif;
+    font-weight: 600;
+    color: rgb(107 179 200 / 0.48);
+    text-shadow: #000000 1px 1px 1px;
+}
+
+.tags {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+}
+
+.tag {
+    padding: 0.4em 0.6em 0.48em 0.6em;
+    font-family: "Ubuntu Light", sans-serif;
+    font-size: clamp(0.80rem, 2vw, 0.96rem);
+    letter-spacing: 0.1rem;
+    line-height: 1;
+    color: #bad2f1;
+    border: 1px solid #425565;
+    border-radius: 0.2rem;
+}
+
+#career {
+    gap: 0.8rem;
+}
+
+#career article header{
+    padding: 0 1.2rem;
+}
+
+#career article {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+#career section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+#career .career-field header {
+    padding: 0.4rem 1.2rem;
+    border-color: #102d35;
+    border-style: solid;
+    border-width: 0.02rem 0 0.02rem 0;
+}
+
+#career h5,
+#career .tiles {
+    padding: 0 1.2rem;
+}
+
+#career h5 {
+    padding-bottom: 0.8rem;
+}
+
+#career .tile {
+    gap: 0;
+    padding: 0;
+    padding-left: 1.2rem;
+    border: none;
+    border-left: 2px solid #102d35;
+}
+#career .tile:hover {
+    border-left-color: #00B0D0;
+}
+#career .tiles {
+    gap: 1.2rem;
+}
+#career .tile dt {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #c7cdcf;
+}
+#career .tile .date {
+    order: -1;
+    margin-bottom: 0.4rem;
+    font-size: 0.88rem;
+    font-style: italic;
+    color: #157e9c;
+}
+#career .tile .place {
+    font-size: 0.88rem;
+    color: #44646a;
+}
+#career .tile .description {
+    margin-top: 0.8rem;
+    padding: 0 0.8rem;
+}
+
+#experience section,
+#education .tiles,
+#training .tiles {
+    margin-bottom: 1.2rem;
+}
