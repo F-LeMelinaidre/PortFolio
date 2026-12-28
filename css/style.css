@@ -197,6 +197,7 @@ main > section {
     position: absolute;
     right: -0.4rem;
     top: -0.4rem;
+    z-index: 5;
     font-family: "Gruppo", sans-serif;
     font-weight: 600;
     color: rgb(107 179 200 / 0.48);
