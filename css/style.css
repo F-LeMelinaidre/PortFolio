@@ -56,6 +56,11 @@ html {
     background-color: #0B1A22;
 }
 
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
 ul {
     list-style: none;
 }
@@ -167,11 +172,20 @@ main > section {
 }
 
 .tile {
+    position: relative;
     display: flex;
     flex-direction: column;
     gap: 0.8rem;
     padding: 1.2rem;
     border-bottom: 0.02rem solid #102d35;
+}
+
+.tile > a {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
 }
 
 .tile header {
