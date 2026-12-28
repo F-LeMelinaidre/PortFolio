@@ -181,6 +181,7 @@ main > section {
 }
 
 .tile > a {
+    display: block;
     position: absolute;
     top: 0;
     bottom: 0;
@@ -189,8 +190,14 @@ main > section {
     z-index: 10;
 }
 
+.tile > a ~ * {
+    pointer-events: none;
+    user-select: none;
+}
+
 .tile header {
     position: relative;
+    z-index: 0;
 }
 
 .tile .meta {
